@@ -1,0 +1,102 @@
+@import url('https://googleapis.com');
+
+header {
+    display: flex;
+    justify-content: start;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    color: aliceblue;
+    position: fixed;
+    top: 10px;
+    left: 4%;
+    width: 92%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px 5px;
+    z-index: 1000;
+}
+
+section {
+  padding-bottom: 30%;
+  padding-top: 20%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+section h3 {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 3%;
+}
+
+section p {
+  padding-bottom: 3%;
+}
+
+body {
+    background: linear-gradient(135deg, #230000 0%, #0d0123 50%, #000000 100%);
+    color: aliceblue;
+}
+
+a {
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    background: rgba(rgba(48, 48, 48, 0.336));
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 7px;
+    box-shadow: 0 4px 17px rgb(128, 125, 255);
+    padding-left: 4px;
+    margin-top: 7px;
+    margin-left: 3px;
+    margin-right: 3px;
+    margin-bottom: 7px;
+}
+
+footer {
+    padding-top: 40%;
+}
+
+footer a {
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    padding-bottom: 3%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    background: rgba(0, 47, 156, 0.156);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(0, 0, 255, 0.336);
+    border-radius: 16px;
+    margin-left: 33%;
+    margin-right: 33%;
+
+
+}
+
+.pagesuivante {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #002b70;
+    margin-left: 21%;
+    margin-right: 21%;
+}
+
+.pageprecedente {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #002b70;
+    margin-left: 21%;
+    margin-right: 21%; 
+    margin-top: 3%; 
+}
